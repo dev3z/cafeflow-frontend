@@ -12,22 +12,28 @@ Currently, two official plugins are available:
 ##add 0.0.0.0
 -----------
 // Server
+````
 app.listen(PORT,'0.0.0.0', () => {
     console.log(`☑️  POS Server is listening on port ${PORT}`);
 })
+````
 ---------
 
 
 
 ##Find this section:
+```
 app.use(cors({
     credentials: true,
     origin: ['http://localhost:5173']
 }))
+````
 -----------------------------------------
-##Change it to:
+##Change it to
+```
 app.use(cors({
     credentials: true,
     origin: ['https://cafeflow-mu.vercel.app', 'http://localhost:5173']
 }))
+````
 
